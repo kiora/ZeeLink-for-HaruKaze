@@ -18,4 +18,4 @@ ZeeLink 是面向 HaruKaze 仪表运行时的无线 CarPlay 接收端，目前�
 
 | 版本 | 运行时要求 | 变更 |
 | --- | --- | --- |
-| **0.6.26-r15** | HaruKaze runtime **0.6.15** | 应用版本保持 0.6.26，应用 ID 为 `ZeeLink`，入口为 `bin/ZeeLink`。更新包内详情卡并启用自定义主题。 |
+| **0.6.26-r15** | HaruKaze runtime **0.6.15** 及以上| 应用版本保持 0.6.26，应用 ID 为 `ZeeLink`，入口为 `bin/ZeeLink`。更新包内详情卡并启用自定义主题。 |
