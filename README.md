@@ -2,6 +2,8 @@
 
 ZeeLink 是面向 HaruKaze 仪表运行时的无线 CarPlay 接收端，目前已在 Zeeho AE5i / AE7 实车测试通过。应用通过 `.hkp` 安装，并可在 HaruKaze 应用列表中显示自定义详情卡。
 
+密钥自备！密钥自备！密钥自备！
+
 ## 详情卡预览
 
 ![ZeeLink 0.6.27 详情卡预览](https://github.com/user-attachments/assets/dee09ccd-5663-4c63-b6b2-1a98f9b29a03)
