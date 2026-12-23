@@ -6,7 +6,7 @@ ZeeLink 是面向 HaruKaze 仪表运行时的无线 CarPlay 接收端，目前�
 
 ## 详情卡预览
 
-![ZeeLink 0.6.28 详情卡预览](<img width="388" height="456" alt="card" src="https://github.com/user-attachments/assets/60d797ac-1c55-4c1e-9bca-73e7cdf1108b" />)
+![ZeeLink 0.6.28 详情卡预览](https://github.com/user-attachments/assets/60d797ac-1c55-4c1e-9bca-73e7cdf1108b)
 
 ## 下载与安装
 
