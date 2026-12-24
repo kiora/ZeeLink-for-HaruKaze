@@ -6,12 +6,12 @@ ZeeLink 是面向 HaruKaze 仪表运行时的无线 CarPlay 接收端，目前�
 
 ## 详情卡预览
 
-![ZeeLink 0.6.28 详情卡预览](https://github.com/user-attachments/assets/60d797ac-1c55-4c1e-9bca-73e7cdf1108b)
+![ZeeLink 0.6.30 详情卡预览](https://github.com/user-attachments/assets/7404be0a-c56d-4518-9b1f-f2f50c9ce928)
 
 ## 下载与安装
 
 1. 先更新到 **HaruKaze runtime 0.6.15** 及以上，安装后重启仪表。
-2. 到 [Releases](https://github.com/kiora/ZeeLink-for-HaruKaze/releases) 下载 **`zeelink-0.6.28.hkp`**，将其导入 HaruKaze 。
+2. 到 [Releases](https://github.com/kiora/ZeeLink-for-HaruKaze/releases) 下载 **`zeelink-0.6.30.hkp`**，将其导入 HaruKaze 。
 3. 在仪表「应用安装」中选中 **ZeeLink for HaruKaze**，按 SET 启动。
 
 
